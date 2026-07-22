@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 1 Quick Quiz — Algorithms & Complexity</title>
+  <style>
+    :root{--bg:#f4f7fb;--card:#fff;--text:#1f2937;--muted:#64748b;--line:#dbe3ee;--accent:#2563eb;--accent-soft:#eaf2ff;--shadow:0 12px 30px rgba(15,23,42,.08)}
+    *{box-sizing:border-box} body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:linear-gradient(180deg,#eef4ff 0%,var(--bg) 220px);color:var(--text);line-height:1.6}
+    .wrap{max-width:920px;margin:0 auto;padding:36px 18px 60px}.back{display:inline-block;margin-bottom:16px;color:var(--accent);font-weight:700;text-decoration:none}.back:hover{text-decoration:underline}.hero,.card{background:var(--card);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow)}.hero{padding:30px;margin-bottom:22px}.card{padding:24px;margin-bottom:18px}
+    h1{margin:0 0 8px;font-size:clamp(2rem,4vw,3.25rem);line-height:1.1;letter-spacing:-.035em} h2{margin:0 0 16px;font-size:1.35rem}.subtitle{color:var(--muted);font-size:1.05rem;margin-bottom:18px}.meta{display:flex;flex-wrap:wrap;gap:10px}.pill{background:var(--accent-soft);color:#1d4ed8;border:1px solid #cfe0ff;padding:7px 12px;border-radius:999px;font-weight:700;font-size:.92rem}
+    .question{padding:18px 0;border-top:1px solid var(--line)}.question:first-of-type{border-top:none;padding-top:0}.q-title{font-weight:800;margin-bottom:10px}.options{display:grid;gap:8px}.options label{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;cursor:pointer;background:#fff}.options label:hover{border-color:#9db8f8;background:#f8fbff}input[type=radio]{margin-right:8px}
+    textarea{width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit;resize:vertical}pre{background:#0f172a;color:#e2e8f0;border-radius:14px;padding:16px;overflow:auto;font-size:.92rem}code{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}.answer-key{display:none}.answer{background:#f8fafc;border-left:4px solid var(--accent);padding:14px 16px;border-radius:10px;margin:12px 0}.answer strong{color:#1d4ed8}.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}button{border:none;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer;font-size:.96rem}.primary{background:var(--accent);color:#fff}.secondary{background:#e2e8f0;color:#0f172a}.score{display:none;margin-top:14px;padding:14px 16px;border-radius:12px;background:#ecfdf5;color:#166534;font-weight:800}.footer{text-align:center;color:var(--muted);font-size:.9rem;margin-top:26px}
+    @media print{body{background:#fff}.wrap{max-width:none;padding:0}.hero,.card{box-shadow:none}.toolbar{display:none}.answer-key{display:block!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <a class="back" href="index.html">← Back to WISC CS Bridge</a>
+    <section class="hero">
+      <h1>Lesson 1 Quick Quiz</h1>
+      <div class="subtitle">Algorithms, Complexity, Memory, and Data Structures</div>
+      <div class="meta"><span class="pill">Suggested time: 10 minutes</span><span class="pill">Total: 10 points</span><span class="pill">Language: English</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Part A — Multiple Choice</h2>
+      <div class="question"><div class="q-title">1. In algorithm analysis, what does O(1) mean?</div><div class="options">
+        <label><input type="radio" name="q1" value="A">A. The operation runs exactly once.</label>
+        <label><input type="radio" name="q1" value="B">B. The operation uses exactly one CPU instruction.</label>
+        <label><input type="radio" name="q1" value="C">C. The running time does not grow with the input size n.</label>
+        <label><input type="radio" name="q1" value="D">D. The operation always takes one second.</label>
+      </div></div>
+      <div class="question"><div class="q-title">2. Which operation is usually considered O(1)?</div><div class="options">
+        <label><input type="radio" name="q2" value="A">A. Traversing an entire array.</label>
+        <label><input type="radio" name="q2" value="B">B. Accessing <code>array[i]</code>.</label>
+        <label><input type="radio" name="q2" value="C">C. Sorting an array.</label>
+        <label><input type="radio" name="q2" value="D">D. Finding the i-th element in a singly linked list.</label>
+      </div></div>
+      <div class="question"><div class="q-title">3. What is the time complexity of this code?</div><pre><code>for (int i = 0; i &lt; n; i++) {
+    System.out.println(array[i]);
+}</code></pre><div class="options">
+        <label><input type="radio" name="q3" value="A">A. O(1)</label><label><input type="radio" name="q3" value="B">B. O(log n)</label><label><input type="radio" name="q3" value="C">C. O(n)</label><label><input type="radio" name="q3" value="D">D. O(n²)</label>
+      </div></div>
+      <div class="question"><div class="q-title">4. What is the time complexity of this code?</div><pre><code>for (int i = 0; i &lt; n; i++) {
+    for (int j = 0; j &lt; n; j++) {
+        System.out.println(i + j);
+    }
+}</code></pre><div class="options">
+        <label><input type="radio" name="q4" value="A">A. O(n)</label><label><input type="radio" name="q4" value="B">B. O(2n)</label><label><input type="radio" name="q4" value="C">C. O(log n)</label><label><input type="radio" name="q4" value="D">D. O(n²)</label>
+      </div></div>
+      <div class="question"><div class="q-title">5. What is a standard requirement for binary search?</div><div class="options">
+        <label><input type="radio" name="q5" value="A">A. The array must contain no duplicates.</label><label><input type="radio" name="q5" value="B">B. The array must already be sorted.</label><label><input type="radio" name="q5" value="C">C. The array length must be even.</label><label><input type="radio" name="q5" value="D">D. The array may contain only integers.</label>
+      </div></div>
+      <div class="question"><div class="q-title">6. In a byte-addressable system, how much memory can a 32-bit address theoretically cover?</div><div class="options">
+        <label><input type="radio" name="q6" value="A">A. 2³² bits</label><label><input type="radio" name="q6" value="B">B. 2³² bytes, or about 4 GiB</label><label><input type="radio" name="q6" value="C">C. 32 bytes</label><label><input type="radio" name="q6" value="D">D. 32 GiB</label>
+      </div></div>
+    </section>
+
+    <section class="card">
+      <h2>Part B — True/False and Short Response</h2>
+      <div class="question"><div class="q-title">7. True or False: Creating an array of length n and initializing every element is usually O(1).</div><div class="options"><label><input type="radio" name="q7" value="True">True</label><label><input type="radio" name="q7" value="False">False</label></div></div>
+      <div class="question"><div class="q-title">8. In one sentence, explain the difference between an interface and a data structure.</div><textarea placeholder="Write your answer here..."></textarea></div>
+      <div class="question"><div class="q-title">9. Arrange these complexities from slowest growth to fastest growth:</div><p><strong>O(n²), O(1), O(n), O(log n)</strong></p><textarea placeholder="Example format: O(...) &lt; O(...) &lt; ..."></textarea></div>
+      <div class="question"><div class="q-title">10. Which method is more suitable for a very large sorted array, and why?</div><pre><code>// Method A
+for (int i = 0; i &lt; array.length; i++) {
+    if (array[i] == target) return i;
+}
+
+// Method B
+while (left &lt;= right) {
+    int mid = left + (right - left) / 2;
+    if (array[mid] == target) return mid;
+    else if (array[mid] &lt; target) left = mid + 1;
+    else right = mid - 1;
+}</code></pre><textarea placeholder="State the better method and explain the complexity difference..."></textarea></div>
+      <div class="toolbar"><button class="primary" onclick="gradeQuiz()">Check Multiple-Choice Score</button><button class="secondary" onclick="toggleAnswers()">Show / Hide Answer Key</button><button class="secondary" onclick="window.print()">Print</button></div>
+      <div class="score" id="scoreBox"></div>
+    </section>
+
+    <section class="card answer-key" id="answerKey">
+      <h2>Answer Key</h2>
+      <div class="answer"><strong>1. C</strong> — O(1) means the cost does not increase as input size n grows.</div>
+      <div class="answer"><strong>2. B</strong> — Array indexing is usually constant time because the address can be calculated directly.</div>
+      <div class="answer"><strong>3. C</strong> — The loop runs n times, so the complexity is O(n).</div>
+      <div class="answer"><strong>4. D</strong> — Two nested loops each run n times, giving n × n = n² operations.</div>
+      <div class="answer"><strong>5. B</strong> — Binary search relies on the data being sorted.</div>
+      <div class="answer"><strong>6. B</strong> — A 32-bit address gives 2³² possible addresses; with one byte per address, that is about 4 GiB.</div>
+      <div class="answer"><strong>7. False</strong> — Initializing n positions takes Θ(n) time.</div>
+      <div class="answer"><strong>8. Sample answer:</strong> An interface defines what operations are available, while a data structure defines how the data is stored and how those operations are implemented.</div>
+      <div class="answer"><strong>9.</strong> O(1) &lt; O(log n) &lt; O(n) &lt; O(n²)</div>
+      <div class="answer"><strong>10. Method B</strong> — Method A is linear search with O(n) time, while Method B is binary search with O(log n) time, so Method B is more suitable for a very large sorted array.</div>
+    </section>
+    <div class="footer">Lesson 1 • Algorithms & Complexity • Quick Quiz</div>
+  </main>
+<script>
+function gradeQuiz(){const answers={q1:'C',q2:'B',q3:'C',q4:'D',q5:'B',q6:'B',q7:'False'};let score=0,answered=0;Object.entries(answers).forEach(([name,correct])=>{const selected=document.querySelector(`input[name="${name}"]:checked`);if(selected){answered++;if(selected.value===correct)score++;}});const box=document.getElementById('scoreBox');box.style.display='block';box.textContent=`Auto-graded score: ${score}/7 correct. (${answered}/7 answered)`;}
+function toggleAnswers(){const key=document.getElementById('answerKey');key.style.display=key.style.display==='block'?'none':'block';if(key.style.display==='block')key.scrollIntoView({behavior:'smooth',block:'start'});}
+</script>
+</body>
+</html>
